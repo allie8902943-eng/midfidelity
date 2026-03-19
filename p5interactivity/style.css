@@ -1,0 +1,24 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  display: block;
+}
+
+
+div {
+  width: 70%; 
+  margin: 20px auto;
+  padding: 10px;
+  border-radius: 20px;
+  line-height: 1.6;
+  font-size: 16px;
+  text-align: center;
+  background-color: #846148;
+  border : 4px dashed #4b5b32;
+
+  transform : translateY(10%);
+  transform : translateX(-15%);
+}
